@@ -1,0 +1,5 @@
+$ git branch -vv
+
+  bug-fix-revert  abc1234 Revert changes
+  bug-fix-typo    def5678 Fix typo
+* main            ghi9012 Merge pull request

@@ -1,0 +1,11 @@
+$ curl https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls/<PR_NUMBER>
+
+{
+  "number": <PR_NUMBER>,
+  "state": "open",
+  "head": {
+    "repo": {
+      "full_name": "omkodre/mcino-Introduction-to-Git-and-GitHub"
+    }
+  }
+}
